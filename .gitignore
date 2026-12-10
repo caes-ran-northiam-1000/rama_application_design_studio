@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+build/
+dist/
+*.spec
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+projects/*.json
+exports/*.md
+rama_application_design_studio/
+
